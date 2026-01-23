@@ -15,7 +15,6 @@ InvoAI is a premium, AI-powered automated billing and inventory management syste
 - **Animations**: Framer Motion
 - **Charts**: Recharts
 - **PDF Generation**: pdf-lib
-- **Icons**: Lucide React
 
 ## 🚀 Getting Started
 
